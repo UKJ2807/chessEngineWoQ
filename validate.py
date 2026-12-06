@@ -31,7 +31,7 @@ import zipfile
 from pathlib import Path, PurePosixPath
 
 if sys.version_info < (3, 10):
-    sys.exit("Please use Python 3.10 or newer (the arena runs Python 3.11).")
+    sys.exit("Please use Python 3.10 or newer (the arena runs Python 3.14).")
 
 import chess
 

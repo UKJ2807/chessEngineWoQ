@@ -1,4 +1,4 @@
-# Same versions as the official arena (Python 3.11).
+# Same versions as the official arena (Python 3.14). Any Python 3.10 or newer works.
 # numpy 2.4 needs Python 3.11+; on Python 3.10 the newest compatible numpy is installed instead.
 chess==1.11.2
 numpy==2.4.4; python_version >= "3.11"

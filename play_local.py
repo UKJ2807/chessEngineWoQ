@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 if sys.version_info < (3, 10):
-    sys.exit("Please use Python 3.10 or newer (the arena runs Python 3.11).")
+    sys.exit("Please use Python 3.10 or newer (the arena runs Python 3.14).")
 
 from core import config, variants
 from core.bot_runner import BotProcess, HumanPlayer

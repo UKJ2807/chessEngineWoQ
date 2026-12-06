@@ -12,7 +12,7 @@ This kit has everything you need to build, test and submit your bot. It uses **t
 
 ## 1. Setup (2 minutes)
 
-You need **Python 3.10 or newer**. The arena runs 3.11.
+You need **Python 3.10 or newer** (any version from 3.10 up works; the arena runs 3.14).
 
 ```bash
 git clone <this repo's URL>
